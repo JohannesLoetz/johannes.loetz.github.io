@@ -1,11 +1,30 @@
 ---
-title: "demosite"
+title: "Library Hiker"
+image: IMG_20250712_161656485_AE.jpg
+about:
+  template: trestles
+  links: 
+    - text: Email
+      icon: envelope
+      href: mailto:josfakeemail@eemail.com
+    - text: Wikipedia
+      icon: wikipedia
+      href: https://www.wikipedia.org/
+  id: partial  
 ---
 
-This is a Quarto website.
+:::{#partial}
+## Skills
+Faster than a speeding bullet
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+More powerful than a locomotive
 
-```{r}
-1 + 1
-```
+Able to leap tall buildings in a single bound
+
+## Education
+High School: Krypton High
+
+College: University of Kansas
+
+Major: Journalism 
+:::
